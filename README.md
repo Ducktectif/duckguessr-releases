@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/patotective43-glitch/duckguessr-releases/media/hero.jpg" alt="Duckguessr, the geo casino" width="100%">
+  <img src="https://raw.githubusercontent.com/Ducktectif/duckguessr-releases/media/hero.jpg" alt="Duckguessr, the geo casino" width="100%">
 </p>
 
 <p align="center">
@@ -8,14 +8,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/patotective43-glitch/duckguessr-releases/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-free-d4a72c?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
-  <a href="https://github.com/patotective43-glitch/duckguessr-releases/releases/latest"><img src="https://img.shields.io/github/v/release/patotective43-glitch/duckguessr-releases?style=for-the-badge&label=version&color=7b2fbe" alt="Latest version"></a>
-  <a href="https://github.com/patotective43-glitch/duckguessr-releases/releases"><img src="https://img.shields.io/github/downloads/patotective43-glitch/duckguessr-releases/total?style=for-the-badge&color=c0392b" alt="Downloads"></a>
+  <a href="https://github.com/Ducktectif/duckguessr-releases/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-free-d4a72c?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://github.com/Ducktectif/duckguessr-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Ducktectif/duckguessr-releases?style=for-the-badge&label=version&color=7b2fbe" alt="Latest version"></a>
+  <a href="https://github.com/Ducktectif/duckguessr-releases/releases"><img src="https://img.shields.io/github/downloads/Ducktectif/duckguessr-releases/total?style=for-the-badge&color=c0392b" alt="Downloads"></a>
   <a href="https://ko-fi.com/patotective"><img src="https://img.shields.io/badge/Support_on_Ko--fi-♥-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi"></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/patotective43-glitch/duckguessr-releases/media/trailer.gif" alt="Duckguessr trailer" width="720">
+  <img src="https://raw.githubusercontent.com/Ducktectif/duckguessr-releases/media/trailer.gif" alt="Duckguessr trailer" width="720">
 </p>
 
 <p align="center"><a href="#español">Leer en español ↓</a></p>
@@ -30,8 +30,8 @@ Then the Owner of the casino joins in, and that's where it goes wrong.
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/patotective43-glitch/duckguessr-releases/media/team-duel.jpg" alt="Team duel intro"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/patotective43-glitch/duckguessr-releases/media/guess.jpg" alt="Placing a guess on the map"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/Ducktectif/duckguessr-releases/media/team-duel.jpg" alt="Team duel intro"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/Ducktectif/duckguessr-releases/media/guess.jpg" alt="Placing a guess on the map"></td>
   </tr>
   <tr>
     <td align="center">1v1, 2v2 or free for all</td>
@@ -43,19 +43,19 @@ Then the Owner of the casino joins in, and that's where it goes wrong.
 
 <table>
   <tr>
-    <td width="55%"><img src="https://raw.githubusercontent.com/patotective43-glitch/duckguessr-releases/media/wheel.jpg" alt="The wheel"></td>
+    <td width="55%"><img src="https://raw.githubusercontent.com/Ducktectif/duckguessr-releases/media/wheel.jpg" alt="The wheel"></td>
     <td><h3>Gambling</h3>Spin the wheel before every round and you always get something good. The further behind you are, the better the prize.</td>
   </tr>
   <tr>
-    <td width="55%"><img src="https://raw.githubusercontent.com/patotective43-glitch/duckguessr-releases/media/upside-down.jpg" alt="Upside-down Street View"></td>
+    <td width="55%"><img src="https://raw.githubusercontent.com/Ducktectif/duckguessr-releases/media/upside-down.jpg" alt="Upside-down Street View"></td>
     <td><h3>Gambling Overdose</h3>Now the wheel can also punish you: upside-down Street View, a pixelated image, a blank map. Works in 2v2.</td>
   </tr>
   <tr>
-    <td width="55%"><img src="https://raw.githubusercontent.com/patotective43-glitch/duckguessr-releases/media/life-swap.jpg" alt="Life Swap chaos event"></td>
+    <td width="55%"><img src="https://raw.githubusercontent.com/Ducktectif/duckguessr-releases/media/life-swap.jpg" alt="Life Swap chaos event"></td>
     <td><h3>Gambling Addiction</h3>Punishments stack round after round, and random chaos events can swap everyone's health.</td>
   </tr>
   <tr>
-    <td width="55%"><img src="https://raw.githubusercontent.com/patotective43-glitch/duckguessr-releases/media/beat-the-house.jpg" alt="Beat the House"></td>
+    <td width="55%"><img src="https://raw.githubusercontent.com/Ducktectif/duckguessr-releases/media/beat-the-house.jpg" alt="Beat the House"></td>
     <td><h3>Beat the House</h3>A final match against the Owner at his own table. His wheel is rigged.</td>
   </tr>
 </table>
@@ -68,13 +68,13 @@ Then the Owner of the casino joins in, and that's where it goes wrong.
 - In a 1v1, once you've locked in your guess you can watch your rival play live until they guess.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/patotective43-glitch/duckguessr-releases/media/lobby.jpg" alt="Party lobby with chat" width="49%">
-  <img src="https://raw.githubusercontent.com/patotective43-glitch/duckguessr-releases/media/victory.jpg" alt="Victory screen" width="49%">
+  <img src="https://raw.githubusercontent.com/Ducktectif/duckguessr-releases/media/lobby.jpg" alt="Party lobby with chat" width="49%">
+  <img src="https://raw.githubusercontent.com/Ducktectif/duckguessr-releases/media/victory.jpg" alt="Victory screen" width="49%">
 </p>
 
 ## How to install
 
-1. Go to [**Releases**](https://github.com/patotective43-glitch/duckguessr-releases/releases/latest) and download `Duckguessr-Setup-x.x.x.exe`.
+1. Go to [**Releases**](https://github.com/Ducktectif/duckguessr-releases/releases/latest) and download `Duckguessr-Setup-x.x.x.exe`.
 2. Run it. Windows may show a blue "Windows protected your PC" box because the installer isn't signed: click **More info → Run anyway**.
 3. The first time you open the game, Windows Firewall will ask for permission. Click **Allow**, or your friends won't be able to find you.
 
@@ -106,7 +106,7 @@ That's it. The game updates itself when there's a new version.
 - Singleplayer modifiers, a countdown in timed singleplayer and a hidden achievement.
 - Unlocked achievements are announced in game, and there's a new guide to the Chaos modes.
 
-All versions are on the [Releases](https://github.com/patotective43-glitch/duckguessr-releases/releases) page.
+All versions are on the [Releases](https://github.com/Ducktectif/duckguessr-releases/releases) page.
 
 ## Support the project
 
@@ -122,7 +122,7 @@ Free ways to help that matter just as much:
 
 - ⭐ Star this repo.
 - Share the game with your friends (it's better with more people).
-- Found a bug or have an idea for a new wheel effect? [Open an issue](https://github.com/patotective43-glitch/duckguessr-releases/issues).
+- Found a bug or have an idea for a new wheel effect? [Open an issue](https://github.com/Ducktectif/duckguessr-releases/issues).
 
 ## Credits
 
@@ -143,6 +143,6 @@ Apareces en algún lugar de Street View, pones tu chincheta en el mapa y gana la
 
 Se juega 1v1, 2v2 o todos contra todos en red local (LAN). También se ha probado con programas de LAN virtual, así que podéis jugar desde casas distintas. Hay además un modo de un jugador para practicar. El juego está en español y en inglés.
 
-**Instalar:** descarga `Duckguessr-Setup-x.x.x.exe` desde [Releases](https://github.com/patotective43-glitch/duckguessr-releases/releases/latest). Si Windows dice "Windows protegió su PC", pulsa **Más información → Ejecutar de todas formas**. La primera vez que abras el juego, pulsa **Permitir** en el aviso del firewall. El juego se actualiza solo.
+**Instalar:** descarga `Duckguessr-Setup-x.x.x.exe` desde [Releases](https://github.com/Ducktectif/duckguessr-releases/releases/latest). Si Windows dice "Windows protegió su PC", pulsa **Más información → Ejecutar de todas formas**. La primera vez que abras el juego, pulsa **Permitir** en el aviso del firewall. El juego se actualiza solo.
 
-**Apoyar el proyecto:** el juego es gratis y lo seguirá siendo. Si quieres echar una ficha, puedes dejar una propina en [Ko-fi](https://ko-fi.com/patotective); ahora mismo el bote es para quitar el aviso azul de Windows al instalar. También ayuda mucho darle una ⭐ al repo, pasárselo a tus amigos y avisarnos de fallos o ideas en [Issues](https://github.com/patotective43-glitch/duckguessr-releases/issues).
+**Apoyar el proyecto:** el juego es gratis y lo seguirá siendo. Si quieres echar una ficha, puedes dejar una propina en [Ko-fi](https://ko-fi.com/patotective); ahora mismo el bote es para quitar el aviso azul de Windows al instalar. También ayuda mucho darle una ⭐ al repo, pasárselo a tus amigos y avisarnos de fallos o ideas en [Issues](https://github.com/Ducktectif/duckguessr-releases/issues).
